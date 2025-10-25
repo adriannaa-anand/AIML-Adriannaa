@@ -1,0 +1,13 @@
+text,airline_sentiment
+"I love the crew, great service","positive"
+"Delay was annoying but staff were friendly","neutral"
+"Lost my luggage, terrible experience","negative"
+"Flight was smooth and on time","positive"
+"Seats were uncomfortable","negative"
+"Check-in was fast and easy","positive"
+"Cancelled without notice","negative"
+"Food was okay","neutral"
+"Very helpful staff at gate","positive"
+"Noisy cabin, poor experience","negative"
+"Boarding was chaotic","negative"
+"Happy with the upgrade","positive"
